@@ -3,5 +3,4 @@ export type GastoModel = {
     categoria: string;
     monto: number;
     fecha: string;
-    descripcion?: string;
 }

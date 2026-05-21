@@ -19,7 +19,9 @@ export default function ListaGastos() {
               key={gasto.id}
               className="flex justify-between items-center bg-gray-50 border border-gray-200 rounded-md px-3 py-2"
             >
-              <span className="text-gray-700">{gasto.descripcion}</span>
+              <span className="font-semibold text-gray-700">
+                {gasto.categoria}
+              </span>
               <span className="font-medium text-gray-800">L {gasto.monto}</span>
             </li>
           ))}

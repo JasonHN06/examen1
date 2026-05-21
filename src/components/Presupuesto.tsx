@@ -25,7 +25,7 @@ export default function Presupuesto() {
           value={valor}
           onChange={(e) => setValor(e.target.value)}
           placeholder="Ej: 15000"
-          className="flex-1 p-2 border border-gray-300 rounded-md bg-gray-50 focus:outline-none focus:ring-2 focus:ring-gray-300"
+          className="flex-1 p-2 border text-black border-gray-300 rounded-md bg-gray-50 focus:outline-none focus:ring-2 focus:ring-gray-300"
         />
         <button
           onClick={guardar}

@@ -6,7 +6,9 @@ export default function page() {
   return (
      <div>
       <GastosGenerales />
-      <ListaGastos />
+      <div className='mt-4'>
+        <ListaGastos />
+      </div>
     </div>
   )
 }

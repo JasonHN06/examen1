@@ -8,7 +8,6 @@ export default function GastosGenerales() {
   const [monto, setMonto] = useState("");
   const [categoria, setCategoria] = useState(categorias[0] || "");
   const [fecha, setFecha] = useState("");
-  const [descripcion, setDescripcion] = useState("");
   const [nuevaCat, setNuevaCat] = useState("");
 
   async function guardar() {
@@ -19,11 +18,9 @@ export default function GastosGenerales() {
       categoria,
       monto: n,
       fecha,
-      descripcion,
     };
     await agregarGasto(g);
     setMonto("");
-    setDescripcion("");
     setFecha("");
   }
 
@@ -42,12 +39,12 @@ export default function GastosGenerales() {
           value={monto}
           onChange={(e) => setMonto(e.target.value)}
           placeholder="Monto"
-          className="w-full p-2 border border-gray-300 rounded-md bg-gray-50 focus:outline-none focus:ring-2 focus:ring-gray-300"
+          className="w-full p-2 border text-black border-gray-300 rounded-md bg-gray-50 focus:outline-none focus:ring-2 focus:ring-gray-300"
         />
         <select
           value={categoria}
           onChange={(e) => setCategoria(e.target.value)}
-          className="w-full p-2 border border-gray-300 rounded-md bg-gray-50 focus:outline-none focus:ring-2 focus:ring-gray-300"
+          className="w-full p-2 border text-black border-gray-300 rounded-md bg-gray-50 focus:outline-none focus:ring-2 focus:ring-gray-300"
         >
           {categorias.map((c) => (
             <option key={c}>{c}</option>
@@ -57,13 +54,7 @@ export default function GastosGenerales() {
           type="date"
           value={fecha}
           onChange={(e) => setFecha(e.target.value)}
-          className="w-full p-2 border border-gray-300 rounded-md bg-gray-50 focus:outline-none focus:ring-2 focus:ring-gray-300"
-        />
-        <input
-          value={descripcion}
-          onChange={(e) => setDescripcion(e.target.value)}
-          placeholder="Descripción"
-          className="w-full p-2 border border-gray-300 rounded-md bg-gray-50 focus:outline-none focus:ring-2 focus:ring-gray-300"
+          className="w-full p-2 border text-black border-gray-300 rounded-md bg-gray-50 focus:outline-none focus:ring-2 focus:ring-gray-300"
         />
         <button
           onClick={guardar}
@@ -80,7 +71,7 @@ export default function GastosGenerales() {
         <input
           value={nuevaCat}
           onChange={(e) => setNuevaCat(e.target.value)}
-          className="flex-1 p-2 border border-gray-300 rounded-md bg-gray-50 focus:outline-none focus:ring-2 focus:ring-gray-300"
+          className="flex-1 p-2 border text-black border-gray-300 rounded-md bg-gray-50 focus:outline-none focus:ring-2 focus:ring-gray-300"
           placeholder="Nombre categoría"
         />
         <button

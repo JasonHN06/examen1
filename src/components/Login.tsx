@@ -25,7 +25,7 @@ export default function Login() {
           placeholder="Usuario"
           value={user}
           onChange={(e) => setUser(e.target.value)}
-          className="w-full p-2 border border-gray-300 rounded-md bg-gray-50 focus:outline-none focus:ring-2 focus:ring-gray-300"
+          className="w-full p-2 border text-black border-gray-300 rounded-md bg-gray-50 focus:outline-none focus:ring-2 focus:ring-gray-300"
         />
         <div className="h-4" />
         <input
@@ -33,7 +33,7 @@ export default function Login() {
           type="password"
           value={pass}
           onChange={(e) => setPass(e.target.value)}
-          className="w-full p-2 border border-gray-300 rounded-md bg-gray-50 focus:outline-none focus:ring-2 focus:ring-gray-300"
+          className="w-full p-2 border text-black border-gray-300 rounded-md bg-gray-50 focus:outline-none focus:ring-2 focus:ring-gray-300"
         />
         <div className="h-5" />
         <button
